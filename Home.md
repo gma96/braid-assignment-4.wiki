@@ -1,0 +1,3 @@
+Welcome to the braid-assignment-4 wiki!
+
+The second script labeled "questionnaire.sh" is the one I began at the beginning. As I left and came back to the project, there were breakthroughs in the code that I wasn't around for, so I kept my separate trial script open to try and reverse-engineer the collaborative work to make it all make sense to me. I had maybe eight or ten different sources found from class materials and the usual sources - StackOverflow, etc., that I'd used to try and parse together the code we needed. I wanted to have my own "aha!" moment so I'd get the full value of the exercise.
